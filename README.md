@@ -30,9 +30,9 @@
 
 Удебеленият ред е избраният модел. Изборът е направен върху `Validation`, а `Test` е използван само за крайната оценка.
 
-![test_predicted_vs_actual](Figures/test_predicted_vs_actual.png)
+![test_predicted_vs_actual](Figures/Images_007.png)
 
-![feature_importance](Figures/feature_importance.png)
+![feature_importance](Figures/Images_009.png)
 
 ## Ограничения
 
