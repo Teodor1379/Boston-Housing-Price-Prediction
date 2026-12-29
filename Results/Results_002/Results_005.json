@@ -1,0 +1,30 @@
+{
+    "LinearRegression": {},
+    "Ridge": {
+        "alpha": 1.0
+    },
+    "KNeighbors": {
+        "n_neighbors": 3,
+        "weights": "distance"
+    },
+    "DecisionTree": {
+        "max_depth": 10,
+        "min_samples_leaf": 3
+    },
+    "RandomForest": {
+        "max_features": 0.66,
+        "min_samples_leaf": 1
+    },
+    "GradientBoosting": {
+        "learning_rate": 0.01,
+        "n_estimators": 1200,
+        "subsample": 0.5
+    },
+    "MLP": {
+        "alpha": 1.0,
+        "hidden_layer_sizes": [
+            128,
+            64
+        ]
+    }
+}

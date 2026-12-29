@@ -1,0 +1,34 @@
+{
+    "feature": "LSTAT",
+    "threshold": 14.400000007640724,
+    "samples": 430,
+    "price": 20.638335356495915,
+    "left": {
+        "feature": "RM",
+        "threshold": 6.676000000231375,
+        "samples": 278,
+        "price": 25.442176870325923,
+        "left": {
+            "samples": 192,
+            "price": 22.272286604389055
+        },
+        "right": {
+            "samples": 86,
+            "price": 34.24306251723383
+        }
+    },
+    "right": {
+        "feature": "CRIM",
+        "threshold": 7.036504962921035,
+        "samples": 152,
+        "price": 14.075397081331573,
+        "left": {
+            "samples": 86,
+            "price": 16.52944507138325
+        },
+        "right": {
+            "samples": 66,
+            "price": 11.415954895288369
+        }
+    }
+}

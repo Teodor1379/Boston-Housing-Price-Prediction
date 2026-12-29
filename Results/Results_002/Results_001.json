@@ -1,0 +1,9 @@
+{
+    "rows": 506,
+    "columns": 13,
+    "missing": 0,
+    "duplicates": 0,
+    "censored": 16,
+    "target_min": 5.0,
+    "target_max": 50.0
+}
